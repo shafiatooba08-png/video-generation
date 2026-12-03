@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  background: #f7f6f2;
+  color: #22231f;
+  font-family: Arial, Helvetica, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 82% 1%, rgba(234, 229, 213, 0.34), transparent 34%),
+    #f7f6f2;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #dce8d5;
+}
+
+.brand-mark {
+  display: flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border-radius: 11px;
+  background: #28332a;
+}
+
+.brand-mark span {
+  width: 4px;
+  border-radius: 999px;
+  background: #d9e8ca;
+}
+
+.brand-mark span:nth-child(1) {
+  height: 10px;
+}
+
+.brand-mark span:nth-child(2) {
+  height: 17px;
+}
+
+.brand-mark span:nth-child(3) {
+  height: 13px;
+}
+
+.form-control {
+  width: 100%;
+  border: 1px solid #e6e5df;
+  border-radius: 10px;
+  background: #fff;
+  color: #252621;
+  outline: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.form-control:focus {
+  border-color: #9bab91;
+  box-shadow: 0 0 0 3px rgba(147, 167, 135, 0.14);
+}
+
+.form-control::placeholder {
+  color: #a6a69f;
+}
+
+.range-control {
+  accent-color: #657f5e;
+}
+
+.subtle-scrollbar {
+  scrollbar-color: #d8d8d0 transparent;
+  scrollbar-width: thin;
+}
